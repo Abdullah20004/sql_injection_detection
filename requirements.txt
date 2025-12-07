@@ -1,0 +1,5 @@
+Flask==3.0.3
+tensorflow==2.16.1
+numpy>=1.26.0
+h5py>=3.10.0
+gunicorn==22.0.0

@@ -1,0 +1,10 @@
+venv312/
+venv312/*
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.venv/
+venv312/

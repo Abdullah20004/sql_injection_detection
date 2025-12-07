@@ -1,0 +1,8 @@
+{
+    "model_name": "BiLSTM + Attention v2 (Deploy-Ready)",
+    "model_type": "bilstm_attention",
+    "max_length": 150,
+    "f1_score": 0.9523809523809523,
+    "accuracy": 0.95,
+    "file_format": "keras"
+}
